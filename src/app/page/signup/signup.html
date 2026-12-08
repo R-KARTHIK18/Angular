@@ -1,0 +1,51 @@
+
+<div class="signup-container">
+
+  <div class="signup-card">
+
+    <h2>Create Account</h2>
+    <p>Register to get started</p>
+
+    <form  (ngSubmit)="signup()">
+
+      
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text"  placeholder="Choose a username"
+        name="username" [(ngModel)]="username" required
+        >
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email"
+        name="email" [(ngModel)]="email"required
+        >
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" placeholder="Create a password"
+        name="password" [(ngModel)]="password"required
+        >
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <input type="password" placeholder="Confirm your password"
+        name="cnfpassword" [(ngModel)]="cnfpassword"required
+        >
+      </div>
+
+      <button type="submit">Sign Up</button>
+
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a routerLink="/login">Login</a>
+    </p>
+
+  </div>
+
+</div>
